@@ -1,0 +1,15 @@
+Modelo de datos para Peticion en 3 Clics
+
+Entidad: Causa
+- id: Identificador unico de la causa
+- titulo: Nombre corto de la peticion o problema
+- descripcion: Explicacion detallada de la causa
+- fecha: Fecha en que se creo la causa
+Sirve para: Guardar la informacion principal de cada peticion que se crea en la plataforma.
+
+Entidad: Apoyo
+- id: Identificador unico del apoyo
+- causa_id: Identificador de la causa a la que se esta apoyando
+- nombre: Nombre de la persona que apoya
+- fecha: Fecha en que se registro el apoyo
+Sirve para: Registrar cada persona que apoya una causa.
