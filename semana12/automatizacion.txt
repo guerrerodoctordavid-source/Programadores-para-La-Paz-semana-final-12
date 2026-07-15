@@ -1,5 +1,10 @@
-Automatizacion con n8n o Telegram
+Automatización con n8n o Telegram para "Petición en 3 Clics"
 
-Evento: Cuando una causa alcanza 100 apoyos.
-Mensaje: Nueva peticion lista: [Titulo de la causa] ha alcanzado 100 apoyos. Ya se genero el PDF oficial.
-Info que NO se envia: Cedulas, telefonos, direcciones, correos personales, datos sensibles.
+Evento que activa la automatización: 
+"Meta de Apoyos Alcanzada" - Cuando una causa alcanza 100 apoyos en la plataforma.
+
+Mensaje que se envía:
+"Hola! Tenemos noticias. La causa [ recursos juveniles] ya alcanzó los 100 apoyos. Ya se generó el PDF oficial de la petición. Puedes descargarlo en la plataforma."
+
+Información que NO debe enviarse por seguridad:
+Cédulas, números de teléfono, direcciones exactas, correos personales de quienes apoyaron, o cualquier dato sensible de los ciudadanos. Solo se envía el título de la causa y el total de apoyos.

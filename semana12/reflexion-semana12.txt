@@ -1,6 +1,9 @@
-Aprendi que la tecnologia ayuda a que la comunidad se organice mas facil.
-Con una plataforma simple podemos unir personas en pocos clics.
-Las bases de datos y el PDF sirven para formalizar peticiones ante entidades.
-Es importante no guardar datos personales que no son necesarios.
-Herramientas como n8n automatizan notificaciones y hacen todo mas rapido.
-Con poca tecnologia pero bien usada podemos generar cambios reales en el barrio.
+Durante este curso del programa "Programadores para la Paz" aprendí que la tecnología es una herramienta poderosa para fortalecer la participación ciudadana.
+
+Antes organizar una comunidad era lento y en papel, ahora entendí que con plataformas simples podemos unir a las personas en pocos clics y hacer que su voz sea escuchada.
+
+Aprendí sobre bases de datos, backend y generación de PDF para formalizar peticiones y darles más peso ante las entidades. También comprendí lo importante que es cuidar los datos personales y no guardar información que no es necesaria.
+
+Quiero agradecerle al profesor, al tutor Raul Estevan y a todo el programa "Programadores para la Paz", la universidad de cartagena y el ministerio de la igualdad por la paciencia, la enseñanza y por mostrarme que con poca tecnología pero bien usada, una comunidad puede organizarse y generar cambios reales en el barrio, en la vereda y en Colombia.
+
+Este curso me motivó a seguir aprendiendo y a usar lo que aprendí para ayudar a mi comunidad..
